@@ -32,6 +32,7 @@ KERNEL_LOCALVERSION ?= "${@qcom_kernel_localversion(d)}"
 SRC_URI = " \
     git://github.com/qualcomm-linux/kernel.git;${SRCBRANCH};protocol=https \
     file://0001-tools-use-basename-to-identify-file-in-gen-mach-type.patch \
+    file://0002-lt9611-preserve-low-i2c-address.patch \
 "
 
 # Additional kernel configs.
